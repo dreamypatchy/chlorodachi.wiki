@@ -1,6 +1,3 @@
->[!CAUTION]
-># ***fill remaining values***
-
 ## App name and description
 
 Chlorodachi helps to manage explandable greenhouses
@@ -11,7 +8,7 @@ People that can't have multiple greenhouses, but can expand the single one they 
 
 ### Example persona
 
-- Name: 
+- Name: Ville Kallio
 
 - Age: 32
 
@@ -31,7 +28,7 @@ Custom: modular system with zone management (similar to Scale track)
 
 | Feature | Implementation |
 | - | - |
-| M1 (Authentication) | - |
+| M1 (Authentication) | single user setup with jwt authentication |
 | M2 (Dashboard) | observe zone states and sensor values in them on dashboard screen |
 | M3 (Remote control) | control heating, irrigation and lighting systems over REST API |
 | M4 (Operating modes) | manual and automatic mode based on trigger-action rules with ranges of allowed values |

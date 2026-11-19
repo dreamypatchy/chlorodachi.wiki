@@ -1,6 +1,3 @@
->[!CAUTION]
->fill empty something
-
 ## Style
 
 ### Logo
@@ -50,8 +47,7 @@ Roboto, as it is the default Android's and Material Design 3 font
 
 ## App diagram
 
->[!CAUTION]
->do this
+<img width="1000" alt="Chart" src="https://github.com/user-attachments/assets/560708c0-594a-4122-9b14-aa77c650419a" />
 
 ## Stack
 

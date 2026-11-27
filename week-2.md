@@ -43,11 +43,15 @@ Roboto, as it is the default Android's and Material Design 3 font
 
 ## Data structure
 
-<img width="500" alt="Chart" src="https://github.com/user-attachments/assets/62fd90cf-4234-417c-ac0e-40f8ccba9761" />
+<img height="500" alt="Chart" src="https://github.com/user-attachments/assets/e45befd3-e79c-4234-977f-aac2fe2154d1" />
+
+[Diagram in Figma](https://www.figma.com/board/AG7P8PCD1OnN6jr5fKhW2g/Chart?node-id=0-1&t=smb4VY0OZ7REP99E-1)
 
 ## App diagram
 
-<img width="1000" alt="Chart" src="https://github.com/user-attachments/assets/560708c0-594a-4122-9b14-aa77c650419a" />
+<img height="500" alt="Untitled" src="https://github.com/user-attachments/assets/915c3140-d626-47ac-9a56-710e023ffa0c" />
+
+[Diagram in Figma](https://www.figma.com/board/k7RqKtsTjl2Yf9bPqQdeuf/Untitled?node-id=0-1&t=Pikd93qEKUMUZfFd-1)
 
 ## Stack
 
@@ -60,7 +64,5 @@ Roboto, as it is the default Android's and Material Design 3 font
 ### Application:
 
 - [Jetpack Compose](https://developer.android.com/compose)
-
-- [Ktor](https://ktor.io/)
 
 - [Room](https://developer.android.com/jetpack/androidx/releases/room)
